@@ -1,0 +1,16 @@
+print("Vamos criar seu mini curriculo!")
+
+nome = input("Nome completo: ")
+email = input("E-mail profissional: ")
+telefone = input("Telefone para conttatos: ")
+formacao = input("Formação atual: ")
+habilidades = input("Liste 3 habilidades separadas por virgula: ")
+objetivo = input("Objetivo profissional: ")
+
+print("\n Mini curriculo\n")
+print(f"Nome: {nome}")
+print(f"E-mail: {email}")
+print(f"telefone: {telefone}")
+print(f"formação: {formacao}")
+print(f"Habiliddades: {habilidades}")
+print(f"Objetivo: {objetivo}")
